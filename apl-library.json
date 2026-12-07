@@ -1,0 +1,20 @@
+{
+  "name": "aiocarrot",
+  "package": "aiocarrot",
+  "version": "1.0.0",
+  "title": "مكتبة aiocarrot — مكتبة aiocarrot للغة APL للغة APL",
+  "description": "مكتبة aiocarrot للغة APL. كلمات عربية للغة APL تلف حزمة aiocarrot.",
+  "entry": "aiocarrot_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiocarrot"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiocarrot"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiocarrot"
+}
